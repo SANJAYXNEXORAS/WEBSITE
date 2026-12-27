@@ -2,7 +2,7 @@
 const CONFIG = {
   github: 'https://github.com/SANJAYXNEXORAS',
   instagram: 'https://www.instagram.com/sa.nj.ay.zz/',
-  email: 'your-email@example.com',
+  email: 'sanjayxadmin@gmail.com',
   formEndpoint: '' // add your form service or backend URL to enable sending
 };
 // image: '' uses generated artwork. repo: '' hides the repository button.
